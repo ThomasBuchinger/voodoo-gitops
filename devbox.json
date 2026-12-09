@@ -1,6 +1,6 @@
 {
   "packages": [
-    "renovate@44.247.1",
+    "renovate@44.262.1",
     "fluxcd@2.10.1",
     "opencode@2.4.4"
   ],
