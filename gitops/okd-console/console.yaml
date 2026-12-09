@@ -88,7 +88,7 @@ spec:
     spec:
       containers:
         - name: console-app
-          image: "quay.io/openshift/origin-console:5.1"  # This CPU does not support 5.2
+          image: "quay.io/openshift/origin-console:5.2"  # This CPU does not support 5.2
           env:
             - name: BRIDGE_USER_AUTH
               value: disabled # no authentication required
