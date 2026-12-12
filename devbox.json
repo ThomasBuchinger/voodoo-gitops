@@ -2,7 +2,7 @@
   "packages": [
     "renovate@44.247.1",
     "fluxcd@2.10.1",
-    "opencode@2.4.4"
+    "opencode@2.5.0"
   ],
   "env": {
     "OPENCODE_CONFIG": ".agents/opencode.json",
