@@ -42,6 +42,8 @@ spec:
         #   value: changeme
         - name: SYNCTHING_METRICSURL
           value: http://syncthing.10.0.0.21.nip.io/api/syncthinghelper/metricsproxy
+        - name: CVE_STATE_FILE
+          value: /data/cve-state.yaml
         ports:
         - name: http
           containerPort: 8080
@@ -60,10 +62,16 @@ spec:
             - ALL
           seccompProfile:
             type: RuntimeDefault
+        volumeMounts:
+          - name: scratch
+            mountPath: /data
       securityContext:
         runAsNonRoot: true
         runAsUser: 1000
         runAsGroup: 1000
+      volumes:
+      - name: scratch
+        emptyDir: {}
 ---
 apiVersion: v1
 kind: Service
